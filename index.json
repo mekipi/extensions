@@ -11,12 +11,12 @@
         "name": "Buon Dua",
         "packageName": "eu.kanade.tachiyomi.extension.en.buondua",
         "resources": {
-          "apkUrl": "https://github.com/mekipi/extensions/releases/download/0805c5b/tachiyomi-en.buondua-v1.6.3.apk",
+          "apkUrl": "https://github.com/mekipi/extensions/releases/download/3872c86/tachiyomi-en.buondua-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/mekipi/extensions-source@main/src/en/buondua/src/main/res/drawable-nodpi/ic_launcher_foreground.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 3,
-        "versionName": "1.6.3",
+        "versionCode": 4,
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
