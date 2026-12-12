@@ -1,1 +1,32 @@
-{"name":"MKP","badgeLabel":"MKP","signingKey":"facba21f091226f4a02db08b67159865e2d6cc66455df901fd51d01261e8dd42","extensionList":{}}
+{
+  "name": "MKP",
+  "badgeLabel": "MKP",
+  "signingKey": "facba21f091226f4a02db08b67159865e2d6cc66455df901fd51d01261e8dd42",
+  "contact": {
+    "website": "https://github.com/mekipi/extensions"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Buon Dua",
+        "packageName": "eu.kanade.tachiyomi.extension.en.buondua",
+        "resources": {
+          "apkUrl": "https://github.com/mekipi/extensions/releases/download/0805c5b/tachiyomi-en.buondua-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/mekipi/extensions-source@main/src/en/buondua/src/main/res/drawable-nodpi/ic_launcher_foreground.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 3,
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": 3329659402575785822,
+            "name": "Buon Dua",
+            "language": "en",
+            "homeUrl": "https://buondua.com"
+          }
+        ]
+      }
+    ]
+  }
+}
